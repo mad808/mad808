@@ -12,6 +12,8 @@
 
 ## 👋 About me
 
+I build and run complete web products: database, backend, interface and hosting. Three of them are live today, and most of my work ships in Turkmen, Russian and English.
+
 <table align="center" width="100%">
   <tr><td width="190"><b>📍 Location</b></td><td><img align="right" src="https://raw.githubusercontent.com/mad808/mad808/main/assets/spacer.svg" width="1000" height="1" alt="" />Ashgabat, Turkmenistan</td></tr>
   <tr><td><b>💼 Role</b></td><td>Full-stack developer (Web and Mobile)</td></tr>
@@ -19,6 +21,95 @@
   <tr><td><b>🤖 On the side</b></td><td>MQL5 scalper bots, Python and Telegram automation</td></tr>
   <tr><td><b>🌍 Looking for</b></td><td>Remote junior/mid-level roles (Web or Python/Backend) and freelance work</td></tr>
   <tr><td><b>🗣️ Languages</b></td><td>Turkmen, Russian, English, Turkish</td></tr>
+</table>
+
+<br/>
+
+## 📦 Live projects
+
+<table align="center" width="100%">
+  <tr>
+    <th align="left" width="190">Project</th>
+    <th align="left"><img align="right" src="https://raw.githubusercontent.com/mad808/mad808/main/assets/spacer.svg" width="1000" height="1" alt="" />What it does</th>
+    <th align="left" width="230">Stack</th>
+  </tr>
+  <tr>
+    <td><a href="https://online-market.alwaysdata.net/"><b>Online Market</b></a></td>
+    <td>Marketplace for stores, restaurants, cars, jobs and second-hand trading in 3 languages</td>
+    <td>Laravel · MySQL · REST API</td>
+  </tr>
+  <tr>
+    <td><a href="https://ulagym.alwaysdata.net/"><b>Ulagym</b></a></td>
+    <td>Car portal with listings, specs, search and dealer inquiries</td>
+    <td>Full-stack web</td>
+  </tr>
+  <tr>
+    <td><a href="http://astoretm.com/"><b>Astore TM</b></a></td>
+    <td>Electronics and fashion storefront with checkout and admin panel</td>
+    <td>Laravel · JavaScript · MySQL</td>
+  </tr>
+</table>
+
+<br/>
+
+## 💻 Code on GitHub
+
+<table align="center" width="100%">
+  <tr>
+    <th align="left" width="190">Repository</th>
+    <th align="left"><img align="right" src="https://raw.githubusercontent.com/mad808/mad808/main/assets/spacer.svg" width="1000" height="1" alt="" />What it does</th>
+    <th align="left" width="230">Stack</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/mad808/Ludo-game"><b>Ludo</b></a></td>
+    <td>Real-time multiplayer board game over local Wi-Fi, for 2–6 players and bots</td>
+    <td>Python · WebSocket</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/mad808/Doctors-Docs"><b>ProDoctors</b></a></td>
+    <td>Doctor search by specialty, clinic and price, with booking and patient reviews</td>
+    <td>Laravel · PostgreSQL</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/mad808/Teacher-Portal"><b>ProTeachers</b></a></td>
+    <td>Academic portal for Turkmenistan: teacher profiles, study materials, chat and SMS login</td>
+    <td>Laravel · Bootstrap</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/mad808/Messenger-LN"><b>Messenger</b></a></td>
+    <td>Chat platform with stories, reactions, gifts, subscriptions and SMS code login</td>
+    <td>Laravel 13 · TypeScript</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/mad808/Gov-Doc-Management"><b>GovDoc</b></a></td>
+    <td>Document management for closed networks: roles, live chat and a full audit log</td>
+    <td>Laravel 12 · Reverb</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/mad808/Marketplace-frontend"><b>Marketplace UI</b></a></td>
+    <td>Marketplace frontend with stories, seller and admin dashboards, in 3 languages</td>
+    <td>React 19 · Vite</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/mad808/Ulagym-Car-Selling-Platform"><b>Ulagym (source)</b></a></td>
+    <td>The code behind the live car portal</td>
+    <td>Laravel 12 · Tailwind</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/mad808/Chat-App-Python"><b>TCP Chat</b></a></td>
+    <td>Desktop chat and file sharing over a custom framed TCP protocol</td>
+    <td>Python · Tkinter</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/mad808/Signal-Bot-TG-XAUUSD"><b>Gold Signal Bot</b></a></td>
+    <td>Telegram bot that tracks gold and silver prices and sends alerts</td>
+    <td>Python · SQLite</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/mad808/Gold-Scalper-mt5-Bot"><b>Gold Scalper EA</b></a></td>
+    <td>MetaTrader 5 expert advisor with RSI/ADX filters and an ATR-based grid</td>
+    <td>MQL5</td>
+  </tr>
 </table>
 
 <br/>
@@ -70,44 +161,6 @@
       <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
       <img src="https://img.shields.io/badge/MQL5-1E3A5F?style=flat-square&logoColor=white" />
     </td>
-  </tr>
-</table>
-
-<br/>
-
-## 🚀 What I build
-
-<table align="center" width="100%">
-  <tr><td width="190"><b>🌐 Web platforms</b></td><td><img align="right" src="https://raw.githubusercontent.com/mad808/mad808/main/assets/spacer.svg" width="1000" height="1" alt="" />Full-stack Laravel and React apps: marketplaces, storefronts and dashboards</td></tr>
-  <tr><td><b>📱 Mobile apps</b></td><td>Cross-platform Flutter apps with clean UI and real backend integration</td></tr>
-  <tr><td><b>🤖 Trading bots</b></td><td>MQL5 scalpers with strict SL/TP and confluence logic</td></tr>
-  <tr><td><b>🐍 Telegram bots</b></td><td>Python bots for automation and business workflows</td></tr>
-</table>
-
-<br/>
-
-## 📦 Live projects
-
-<table align="center" width="100%">
-  <tr>
-    <th align="left" width="190">Project</th>
-    <th align="left"><img align="right" src="https://raw.githubusercontent.com/mad808/mad808/main/assets/spacer.svg" width="1000" height="1" alt="" />What it does</th>
-    <th align="left" width="230">Stack</th>
-  </tr>
-  <tr>
-    <td><a href="https://online-market.alwaysdata.net/"><b>Online Market</b></a></td>
-    <td>Marketplace for stores, restaurants, cars, jobs and second-hand trading in 3 languages</td>
-    <td>Laravel · MySQL · REST API</td>
-  </tr>
-  <tr>
-    <td><a href="https://ulagym.alwaysdata.net/"><b>Ulagym</b></a></td>
-    <td>Car portal with listings, specs, search and dealer inquiries</td>
-    <td>Full-stack web</td>
-  </tr>
-  <tr>
-    <td><a href="http://astoretm.com/"><b>Astore TM</b></a></td>
-    <td>Electronics and fashion storefront with checkout and admin panel</td>
-    <td>Laravel · JavaScript · MySQL</td>
   </tr>
 </table>
 
