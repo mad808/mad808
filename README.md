@@ -78,7 +78,7 @@ I build and run complete web products: database, backend, interface and hosting.
   <tr>
     <td><a href="https://github.com/mad808/Messenger-LN"><b>Messenger</b></a></td>
     <td>Chat platform with stories, reactions, gifts, subscriptions and SMS code login</td>
-    <td>Laravel 13 · TypeScript</td>
+    <td>TypeScript · WebSocket</td>
   </tr>
   <tr>
     <td><a href="https://github.com/mad808/Gov-Doc-Management"><b>GovDoc</b></a></td>
